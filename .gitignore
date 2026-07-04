@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# DB / vector store
+*.db
+chroma_store/
+
+# Node
+node_modules/
+dist/
+.env.local
+
+# OS
+.DS_Store
+.vscode/
