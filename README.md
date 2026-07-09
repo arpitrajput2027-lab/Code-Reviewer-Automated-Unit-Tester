@@ -1,4 +1,4 @@
-# ReadyIndex — AI-Powered GitHub Codebase Analyzer v 0.1.0
+# ReadyIndex — AI-Powered GitHub Codebase Analyzer (v0.1.0)
 
 Full-stack app: connect GitHub → pick a public repo → get an AI-generated
 project summary, tech-stack detection, bug/code-review report, a code
